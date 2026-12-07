@@ -61,3 +61,14 @@ $$\text{Unstructured Text / PDFs / Tables} \;\xrightarrow{\textbf{1. Symbolizers
 4. **[`frameworks-and-architectures`](https://github.com/neurosymbolic-ai/frameworks-and-architectures)** — `Scallop`, `DeepProbLog`, `LTNtorch`, `Synalinks`, `AlphaGeometry2`, `LLM-Modulo` & `LangChain` contrast.
 5. **[`reasoning-datasets-and-benchmarks`](https://github.com/neurosymbolic-ai/reasoning-datasets-and-benchmarks)** — `28` evaluation suites (`ARC-AGI`, `BFCL V4`, `FOLIO`, `AGM-Bench`, `GSM-Symbolic`, `PlanBench`).
 6. **[`mcp-and-agent-security`](https://github.com/neurosymbolic-ai/mcp-and-agent-security)** — MCP poisoning scanners, microVM/Wasm sandboxes, safe `Text-to-SQL` & symbolic pre-execution airlocks.
+
+---
+
+## Selected Academic & Systems Literature on Neural-to-Symbolic Grounding
+
+- **[Zaratiana et al. (NAACL 2024) — GLiNER: Generalist Model for NER Using Bidirectional Transformer](https://arxiv.org/abs/2311.08526)** — O(1)-pass character-offset span scoring avoiding autoregressive token hallucination.
+- **[Willard & Louf (arXiv:2307.09702) — Efficient Guided Generation for LLMs (Outlines FSM)](https://arxiv.org/abs/2307.09702)** — Pre-compiled finite-state automaton logit masks guaranteeing 100% grammar-valid structured output.
+- **[Han et al. (EMNLP 2024) — FOLIO: Natural Language Reasoning with First-Order Logic](https://arxiv.org/abs/2209.00840)** — Benchmarking semantic translation from natural-language premises into formal FOL clauses.
+- **[INT8 ONNX Span & Relation Grounding into Schema.org JSON-LD (Java & Python)](https://www.iunera.com/kraken/neuro-symbolic-ai/gliner-neuro-symbolic-extractor-int8-onnx-schema-org-json-ld-java-python/)** — Engineering walkthrough of 22 ms/doc CPU entity-relation extraction mapped directly onto typed JSON-LD graphs.
+- **[Symbolic Speculative Decoding & Bidirectional Neuro-Symbolic Harnesses](https://www.iunera.com/kraken/neuro-symbolic-ai/agi-is-a-neuro-symbolic-harness-symbolic-speculative-decoding/)** — Coupling fast neural symbolizers and grammar masks with downstream solver feedback loops.
+- **[End-to-End Symbolizer-to-Solver Runtime Reference (YPipe)](https://ypipe.com/)** — Integrated runtime executing INT8 ONNX symbolizers, stated-rule parsers, and formal reasoning engines locally.
