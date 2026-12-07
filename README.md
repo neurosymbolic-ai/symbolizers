@@ -4,7 +4,7 @@ Every deterministic **[Symbolic AI Engine](https://github.com/neurosymbolic-ai/s
 
 **Symbolizers** solve the **Symbol Grounding bottleneck**: specialized models, parsers, and grammar transducers that convert raw unstructured inputs into **verbatim spans, directed `(subject, relation, object)` triples, `Schema.org` / W3C `JSON-LD`, or formal logic clauses**—**without** performing multi-hop reasoning themselves and **without** `70B`-parameter LLM token-synthesis hallucinations.
 
-$$\text{Unstructured Text / PDFs / Tables} \;\xrightarrow{\textbf{1. Symbolizers (This Repo)}}\; \text{Discrete Symbols \& Triples} \;\xrightarrow{\textbf{2. Symbolic AI Engines}}\; \text{Exact Proofs, Plans \& Invariants}$$
+$$\text{Unstructured Text / PDFs / Tables} \;\xrightarrow{\textbf{1. Symbolizers (This Repo)}}\; \text{Discrete Symbols and Triples} \;\xrightarrow{\textbf{2. Symbolic AI Engines}}\; \text{Exact Proofs, Plans and Invariants}$$
 
 > **🤖 Deep AI Research Synthesis — Pull Requests for Corrections & Additions Welcome!**
 > This directory and its technical dossiers were synthesized with **Deep AI Research** and verified against primary repositories and papers. Pull Requests and Issues for corrections, benchmark updates, or new symbolizer additions are warmly welcome via [`CONTRIBUTING.md`](CONTRIBUTING.md)!
