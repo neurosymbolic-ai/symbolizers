@@ -1,0 +1,17 @@
+name: "🔎 Propose a Symbolizer Model, Parser, or Grammar Engine"
+description: "Suggest a neural-to-symbolic grounding model, layout parser, or constrained decoder."
+title: "[Symbolizer]: "
+labels: ["symbolizer", "enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Model / Tool Name & Repository or Hugging Face URL
+    validations:
+      required: true
+  - type: textarea
+    id: specs
+    attributes:
+      label: Symbolic Output Format, Latency & License
+    validations:
+      required: true

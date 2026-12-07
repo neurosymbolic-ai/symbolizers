@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "AI Symbolizers: Neural-to-Symbolic Grounding Models, Layout Parsers & Grammar Transducers"
+message: "If you reference this taxonomy, comparison dataset, or executable reference suite in research or engineering documentation, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Neuro-Symbolic AI Open Collective"
+repository-code: "https://github.com/neurosymbolic-ai/symbolizers"
+url: "https://neurosymbolic-ai.github.io/symbolizers/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-07"
+keywords:
+  - "symbolizer"
+  - "symbol grounding"
+  - "GLiNER"
+  - "gliner-neuro-symbolic-extractor"
+  - "JSON-LD extraction"
+  - "neuro-symbolic AI"
