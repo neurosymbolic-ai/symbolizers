@@ -3,10 +3,12 @@
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/</loc><lastmod>2026-04-20</lastmod><priority>1.0</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/gliner-ecosystem.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/gliner-neuro-symbolic-extractor.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/nuextract-gollie-and-span-extractors.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/ontology-linkers-sapbert-blink-genre.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/knowgl-and-rebel-triplet-extractors.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/docling-and-layout-symbolizers.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/tagop-tabular-span-symbolizer.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/vision-speech-and-scientific-symbolizers.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/nl-to-fol-datalog-and-sparql-parsers.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/symbolizers/guides/fsm-and-cfg-constrained-decoders.html</loc><lastmod>2026-04-20</lastmod><priority>0.8</priority></url>
 </urlset>
